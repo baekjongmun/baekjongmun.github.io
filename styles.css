@@ -1730,7 +1730,7 @@ body.is-locked {
 .as-promise__foot .btn {
   flex: none;
 }
-.as-promise__foot a {
+.as-promise__foot p a {
   color: var(--blue-strong);
   font-weight: 800;
   text-decoration: underline;
